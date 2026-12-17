@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anti-Drug Prevention System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f8fb;
+            color: #333;
+        }
+
+        header {
+            background: #123c69;
+            color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px;
+            background: linear-gradient(
+                rgba(18,60,105,0.85),
+                rgba(18,60,105,0.85)
+            ), url("https://images.unsplash.com/photo-1529390079861-591de354faf5");
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #ffd166;
+            color: #123c69;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin: 8px;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        .section {
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: #123c69;
+            margin-bottom: 25px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            width: 260px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #123c69;
+            margin-bottom: 15px;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 15px;
+            color: #0077b6;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #123c69;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Drug-Free Life</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="awareness.html">Awareness</a>
+            <a href="resources.html">Resources</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Say NO to Drugs</h1>
+        <p>
+            Building a healthy society through drug awareness,
+            education and prevention.
+        </p>
+
+        <a href="about.html" class="btn">Learn More</a>
+        <a href="login.html" class="btn">Login / Register</a>
+    </section>
+
+    <section class="section">
+        <h2>Welcome to Anti-Drug Prevention System</h2>
+
+        <p>
+            Our mission is to create awareness about the harmful
+            effects of drugs and help people choose a healthy
+            and drug-free lifestyle.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>Explore Our Services</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Drug Awareness</h3>
+                <p>Learn about different types of drugs and
+                their harmful effects on society.</p>
+                <a href="awareness.html">Read More →</a>
+            </div>
+
+            <div class="card">
+                <h3>Prevention Programs</h3>
+                <p>Discover educational programs and
+                prevention activities.</p>
+                <a href="programs.html">Explore →</a>
+            </div>
+
+            <div class="card">
+                <h3>Help & Support</h3>
+                <p>Find useful resources and guidance
+                for people affected by drug abuse.</p>
+                <a href="resources.html">Get Help →</a>
+            </div>
+
+            <div class="card">
+                <h3>Login / Register</h3>
+                <p>Access your account and participate
+                in awareness activities.</p>
+                <a href="login.html">Login Now →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Drug-Free Life | Anti-Drug Prevention System</p>
+        <p>Stay Healthy | Stay Safe | Say No to Drugs</p>
+    </footer>
+
+</body>
+</html>
